@@ -56,3 +56,6 @@ Impact
 Tableau Dashboard: -
 https://lnkd.in/gm-FKQic
 
+Connect With Me
+
+LinkedIn: (https://www.linkedin.com/in/itsrachitjain/) GitHub: (https://github.com/itsrachitjain)
